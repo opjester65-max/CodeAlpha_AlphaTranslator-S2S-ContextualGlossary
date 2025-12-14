@@ -1,0 +1,7 @@
+{
+  "name": "Alpha-Translator Elite",
+  "description": "A flagship multimodal translation application featuring context-aware terminology handling and seamless voice conversation mode.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
